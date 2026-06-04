@@ -1,0 +1,136 @@
+/* Jayden Steckel */
+/* Project 8 HTML/CSS Resume Page */
+/* Some layout ideas are inspired by the class demo projects. */
+
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    background-color: #f4f7fb;
+}
+
+/* Background image with transparency */
+body:before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.12;
+    z-index: -1;
+}
+
+header {
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2f5d8c;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #1f3f5b;
+    font-size: 2.3rem;
+    margin-bottom: 8px;
+}
+
+h2 {
+    color: #2f5d8c;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #2f5d8c;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #333;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 2px solid #d5dde8;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    margin-left: 25px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+a {
+    color: #2f5d8c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    background-color: #1f3f5b;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+.project-card {
+    border: 1px solid #d5dde8;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+    background-color: #f9fbff;
+}
+
+.project-card h3 {
+    color: #1f3f5b;
+}
